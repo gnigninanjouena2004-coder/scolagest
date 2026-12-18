@@ -11,6 +11,10 @@ return new class extends Migration
      */
     public function up(): void
     {
+       $table->string('nom');
+       $table->string('prenom');
+       $table->string('matricule')->unique();
+        
         Schema::create('students', function (Blueprint $table) {
             $table->id();
             $table->timestamps();
